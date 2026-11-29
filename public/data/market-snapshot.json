@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29T17:48:23+08:00",
+ "asOf": "2026-11-30T02:28:53+08:00",
  "sources": [
   "Yahoo Finance"
  ],
@@ -395,17 +395,17 @@
    "source": "Yahoo Finance"
   },
   "usdcnh": {
-   "price": 6.6542,
+   "price": 6.6543,
    "changePct": 0.0,
    "spark": [
     6.65
    ],
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-29",
    "source": "Yahoo Finance"
   },
   "btc": {
-   "price": 58501.0195,
-   "changePct": -1.383,
+   "price": 60899.9688,
+   "changePct": 2.661,
    "spark": [
     77434.75,
     78248.45,
@@ -436,7 +436,7 @@
     60494.71,
     59866.37,
     59321.42,
-    58501.02
+    60899.97
    ],
    "asOf": "2026-11-29",
    "source": "Yahoo Finance"
