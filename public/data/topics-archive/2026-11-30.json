@@ -1,0 +1,229 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T18:47:29.427Z",
+  "snapshots": [
+    "02:47"
+  ],
+  "topics": [
+    {
+      "id": "2026-11-30-01",
+      "title": "深聊丨ai之后，钱会往哪去？",
+      "reason": "热度 58（温热）；1 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 58,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "newsUrl": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "source": "CNBC",
+      "publishedAt": 1795978006000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-02",
+      "title": "美元的另一面：那些被忽略的长期变量",
+      "reason": "热度 46（温热）；50 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 46,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "据华尔街日报：迪士尼(DIS.N)新作《魔法秘境》（Hexed）在假期周末全球首映，票房表现疲软，仅收获5700万美元，其在北美市场的首映票房为3200万美元，成为好莱坞...",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1795975044000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-03",
+      "title": "从加息聊起：普通投资者能学到什么",
+      "reason": "热度 40（温热）；1 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 43,
+      "heat": 40,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "加息",
+      "newsTitle": "道明：美股抛售尚未形成明显压力 当心市场提高加息押注",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1795974232000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-04",
+      "title": "深聊丨汇率之后，钱会往哪去？",
+      "reason": "热度 29（平静）；7 小时内事件，仍在发酵窗口；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 43,
+      "heat": 29,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "汇率",
+      "newsTitle": "伊朗美元汇率首次突破300万里亚尔",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamesa4041137.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1795953270000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-05",
+      "title": "从fed聊起：普通投资者能学到什么",
+      "reason": "热度 33（平静）；5 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 33,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "A stock-market bottom could be forming &#x2014; but the Fed remains a wild card",
+      "newsUrl": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1795960800000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-06",
+      "title": "深聊丨宏观政策之后，钱会往哪去？",
+      "reason": "热度 35（平静）；13 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 35,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "以色列寻求对一名巴勒斯坦人判处死刑",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1795977263000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-07",
+      "title": "从rate聊起：普通投资者能学到什么",
+      "reason": "热度 28（平静）；6 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 38,
+      "heat": 28,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "rate",
+      "newsTitle": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "newsUrl": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "source": "CNBC",
+      "publishedAt": 1795957201000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-08",
+      "title": "英伟达的另一面：那些被忽略的长期变量",
+      "reason": "热度 27（平静）；8 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 37,
+      "heat": 27,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "英伟达",
+      "newsTitle": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
+      "newsUrl": "https://wallstreetcn.com/articles/3786932",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1795949056000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-09",
+      "title": "深聊丨dow之后，钱会往哪去？",
+      "reason": "热度 26（平静）；3 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 33,
+      "heat": 26,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
+      "newsUrl": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1795967100000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    },
+    {
+      "id": "2026-11-30-10",
+      "title": "原油之后，哪些资产会被重新定价？",
+      "reason": "热度 25（平静）；2 小时内事件，仍在发酵窗口；属「大宗商品」主线，贴合国内盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "中国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 33,
+      "heat": 25,
+      "angle": "供需格局与价格弹性",
+      "keyword": "原油",
+      "newsTitle": "财联社11月30日电，据报道，三艘油轮出现在沙特位于波斯湾的主要出口设施处装载原油。",
+      "newsUrl": "https://www.cls.cn/detail/2547542",
+      "source": "财联社电报",
+      "publishedAt": 1795969879000,
+      "firstSeenAt": "2026-11-29T18:47:29.427Z",
+      "lastSeenAt": "2026-11-29T18:47:29.427Z"
+    }
+  ]
+}
