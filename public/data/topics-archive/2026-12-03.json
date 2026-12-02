@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T22:57:37.166Z",
+  "snapshots": [
+    "06:57"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-03-01",
+      "title": "ai刷屏：AI 军备竞赛进入新赛点",
+      "reason": "热度 89（爆发）；10 分钟内新鲜事件，时效性强；7 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 微博快讯，同步公众号深度。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "微博快讯",
+        "公众号深度",
+        "短视频快评"
+      ],
+      "grade": "S",
+      "score": 85,
+      "heat": 89,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
+      "newsUrl": "https://wallstreetcn.com/articles/3787163",
+      "source": "华尔街见闻",
+      "publishedAt": 1796251657000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-02",
+      "title": "黄金之后，哪些资产会被重新定价？",
+      "reason": "热度 72（热门）；12 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步微博快讯。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 72,
+      "angle": "供需格局与价格弹性",
+      "keyword": "黄金",
+      "newsTitle": "大宗商品综述：油价收高 中东袭击风险 铜价延续反弹 钯金飙升逾7%",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhv0610438.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1796251564000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-03",
+      "title": "一张图看懂铜这波行情的驱动因子",
+      "reason": "热度 73（热门）；2 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步微博快讯。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 69,
+      "heat": 73,
+      "angle": "供需格局与价格弹性",
+      "keyword": "铜",
+      "newsTitle": "12月3日隔夜要闻：美股涨跌不一 道指七连涨 欧股五连涨 油价收高 铜价延续反弹 钯金飙升逾7%",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqk6409965.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1796252152000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-04",
+      "title": "深聊丨央行之后，钱会往哪去？",
+      "reason": "热度 69（热门）；8 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 69,
+      "heat": 69,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "央行",
+      "newsTitle": "今日重点关注的财经数据与事件：2026年12月3日 周四",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796251800000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-05",
+      "title": "汇率的另一面：那些被忽略的长期变量",
+      "reason": "热度 58（温热）；5 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 58,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "汇率",
+      "newsTitle": "花旗预计，日本当局将在日元兑美元跌破164之前出手干预，也可能在162附近采取行动。 包括Osamu Takashima在内的策略师认为，日本官员将寻求推动日元回升至155附...",
+      "newsUrl": "https://wallstreetcn.com/livenews/3209664",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1796251987000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-06",
+      "title": "深聊丨美联储之后，钱会往哪去？",
+      "reason": "热度 58（温热）；44 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 58,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "12月3日外盘头条：卢特尼克改期出席英伟达听证 黄仁勋意外现身英伟达GTC大会 花旗预计美联储将连续两次加息",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhs9115519.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1796249658000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-07",
+      "title": "从美元聊起：普通投资者能学到什么",
+      "reason": "热度 55（温热）；17 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 62,
+      "heat": 55,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "微软(MSFT.O)宣布季度股息为每股0.98美元。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796251245000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-08",
+      "title": "深聊丨英伟达之后，钱会往哪去？",
+      "reason": "热度 51（温热）；32 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 59,
+      "heat": 51,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "英伟达",
+      "newsTitle": "据NBC新闻：美国众议院情报委员会要求于12月9日就英伟达(NVDA.O)CEO黄仁勋举行听证会。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796250349000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-09",
+      "title": "从微软聊起：普通投资者能学到什么",
+      "reason": "热度 57（温热）；46 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 57,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "微软",
+      "newsTitle": "Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻",
+      "newsUrl": "https://wallstreetcn.com/articles/3787223",
+      "source": "华尔街见闻",
+      "publishedAt": 1796249495000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-10",
+      "title": "nvidia的另一面：那些被忽略的长期变量",
+      "reason": "热度 56（温热）；10 分钟内新鲜事件，时效性强；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 56,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "nvidia",
+      "newsTitle": "Lutnick signals he’s OK with public Senate hearing: ‘I have nothing to hide’",
+      "newsUrl": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "source": "CNBC",
+      "publishedAt": 1796251700000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-11",
+      "title": "就业的另一面：那些被忽略的长期变量",
+      "reason": "热度 55（温热）；36 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 55,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "就业",
+      "newsTitle": "美国债市：油价上涨之际国债收跌 SOFR看涨期权获买入",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhs9119380.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1796250089000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-12",
+      "title": "inflation的另一面：那些被忽略的长期变量",
+      "reason": "热度 52（温热）；56 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 52,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "inflation",
+      "newsTitle": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+      "newsUrl": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+      "source": "FT Markets",
+      "publishedAt": 1796248922000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    },
+    {
+      "id": "2026-12-03-13",
+      "title": "深聊丨科创之后，钱会往哪去？",
+      "reason": "热度 48（温热）；14 分钟内新鲜事件，时效性强；属「A股港股」主线，贴合国内盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从资金面 + 产业主线切入。",
+      "category": "A股港股",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 49,
+      "heat": 48,
+      "angle": "资金面 + 产业主线",
+      "keyword": "科创",
+      "newsTitle": "多只核心宽基指数即将调样，指数基金科技配置属性增强",
+      "newsUrl": "https://wallstreetcn.com/livenews/3209660",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1796251456000,
+      "firstSeenAt": "2026-12-02T22:57:37.166Z",
+      "lastSeenAt": "2026-12-02T22:57:37.166Z"
+    }
+  ]
+}
