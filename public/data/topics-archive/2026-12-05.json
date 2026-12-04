@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T22:39:28.346Z",
+  "snapshots": [
+    "06:39"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-05-01",
+      "title": "ai刷屏：AI 军备竞赛进入新赛点",
+      "reason": "热度 95（爆发）；30 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 微博快讯，同步公众号深度。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "微博快讯",
+        "公众号深度",
+        "直播话题"
+      ],
+      "grade": "S",
+      "score": 90,
+      "heat": 95,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷",
+      "newsUrl": "https://wallstreetcn.com/articles/3787396",
+      "source": "华尔街见闻",
+      "publishedAt": 1796422167000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-02",
+      "title": "深聊丨美联储之后，钱会往哪去？",
+      "reason": "热度 76（热门）；12 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 76,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "周六你需要知道的隔夜全球要闻：特朗普重申美联储必须降息，美科技股大跌，英伟达确认推迟提交季度10-Q文件，比特币跌破5万美元",
+      "newsUrl": "https://www.cls.cn/detail/2553717",
+      "source": "财联社电报",
+      "publishedAt": 1796423250000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-03",
+      "title": "深聊丨英伟达之后，钱会往哪去？",
+      "reason": "热度 59（温热）；50 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「科技AI」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 59,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "英伟达",
+      "newsTitle": "英伟达(NVDA.O)：上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796420994000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-04",
+      "title": "深聊丨非农之后，钱会往哪去？",
+      "reason": "热度 63（热门）；25 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 62,
+      "heat": 63,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "非农",
+      "newsTitle": "美国股市：标普500指数下跌 科技股担忧及非农就业数据疲软拖累市场",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5179527.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1796422482000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-05",
+      "title": "黄金之后，哪些资产会被重新定价？",
+      "reason": "热度 55（温热）；37 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 55,
+      "angle": "供需格局与价格弹性",
+      "keyword": "黄金",
+      "newsTitle": "国际金价在非农日涨超1.5%，现货白银本周涨超5.7%",
+      "newsUrl": "https://wallstreetcn.com/livenews/3210899",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1796421779000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-06",
+      "title": "深聊丨crypto之后，钱会往哪去？",
+      "reason": "热度 55（温热）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「加密货币」主线，贴合全球受众；建议首发 播客；适合 40 分钟对谈展开，嘉宾可从机构化进程与链上数据切入。",
+      "category": "加密货币",
+      "region": "全球",
+      "platforms": [
+        "播客"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 55,
+      "angle": "机构化进程与链上数据",
+      "keyword": "crypto",
+      "newsTitle": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "newsUrl": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "source": "FT Markets",
+      "publishedAt": 1796420283000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-07",
+      "title": "从标普聊起：普通投资者能学到什么",
+      "reason": "热度 54（温热）；19 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 56,
+      "heat": 54,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "标普",
+      "newsTitle": "财联社12月5日电，标普道琼斯指数公司将Cheniere Energy Inc.（LNG）、Roivant Sciences Ltd.（ROIV）纳入标普500指数公司，取代Mosaic、Alexandria Real Estate...",
+      "newsUrl": "https://www.cls.cn/detail/2553718",
+      "source": "财联社电报",
+      "publishedAt": 1796422856000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-08",
+      "title": "从nasdaq聊起：普通投资者能学到什么",
+      "reason": "热度 54（温热）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 56,
+      "heat": 54,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "nasdaq",
+      "newsTitle": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+      "newsUrl": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "publishedAt": 1796419521000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    },
+    {
+      "id": "2026-12-05-09",
+      "title": "深聊丨纳斯达克之后，钱会往哪去？",
+      "reason": "热度 51（温热）；17 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合国内盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 51,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "纳斯达克",
+      "newsTitle": "12月5日热门中概股多数下跌，台积电跌4.69%，阿里巴巴跌2.15%",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5182624.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1796422950000,
+      "firstSeenAt": "2026-12-04T22:39:28.346Z",
+      "lastSeenAt": "2026-12-04T22:39:28.346Z"
+    }
+  ]
+}
