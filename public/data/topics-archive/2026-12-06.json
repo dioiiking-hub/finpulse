@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T18:51:07.436Z",
+  "snapshots": [
+    "02:51"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-06-01",
+      "title": "深聊丨美联储之后，钱会往哪去？",
+      "reason": "热度 63（热门）；42 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 59,
+      "heat": 63,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "CPI前瞻：通胀料将迎来好消息，但美联储转向或仍需更多降温信号",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796494141000,
+      "firstSeenAt": "2026-12-05T18:51:07.436Z",
+      "lastSeenAt": "2026-12-05T18:51:07.436Z"
+    },
+    {
+      "id": "2026-12-06-02",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 52（温热）；1 小时内事件，仍在发酵窗口；5 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 59,
+      "heat": 52,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "两大AI巨头：测试未发布模型发现部分密码弱点 迁移提前至明年上半年",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796491649000,
+      "firstSeenAt": "2026-12-05T18:51:07.436Z",
+      "lastSeenAt": "2026-12-05T18:51:07.436Z"
+    },
+    {
+      "id": "2026-12-06-03",
+      "title": "从宏观政策聊起：普通投资者能学到什么",
+      "reason": "热度 38（平静）；17 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 38,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "中国驻沙特使馆发布安全提醒",
+      "newsUrl": "https://www.cls.cn/detail/2553944",
+      "source": "财联社电报",
+      "publishedAt": 1796495640000,
+      "firstSeenAt": "2026-12-05T18:51:07.436Z",
+      "lastSeenAt": "2026-12-05T18:51:07.436Z"
+    },
+    {
+      "id": "2026-12-06-04",
+      "title": "深聊丨sec之后，钱会往哪去？",
+      "reason": "热度 30（平静）；3 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 39,
+      "heat": 30,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "sec",
+      "newsTitle": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "newsUrl": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1796487360000,
+      "firstSeenAt": "2026-12-05T18:51:07.436Z",
+      "lastSeenAt": "2026-12-05T18:51:07.436Z"
+    },
+    {
+      "id": "2026-12-06-05",
+      "title": "从crypto聊起：普通投资者能学到什么",
+      "reason": "热度 30（平静）；5 小时内事件，仍在发酵窗口；属「加密货币」主线，贴合全球受众；建议首发 播客；适合 40 分钟对谈展开，嘉宾可从机构化进程与链上数据切入。",
+      "category": "加密货币",
+      "region": "全球",
+      "platforms": [
+        "播客"
+      ],
+      "grade": "B",
+      "score": 36,
+      "heat": 30,
+      "angle": "机构化进程与链上数据",
+      "keyword": "crypto",
+      "newsTitle": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+      "newsUrl": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "source": "FT Markets",
+      "publishedAt": 1796478716000,
+      "firstSeenAt": "2026-12-05T18:51:07.436Z",
+      "lastSeenAt": "2026-12-05T18:51:07.436Z"
+    }
+  ]
+}
