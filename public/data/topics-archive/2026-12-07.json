@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T18:47:47.202Z",
+  "snapshots": [
+    "02:47"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-07-01",
+      "title": "深聊丨ai之后，钱会往哪去？",
+      "reason": "热度 54（温热）；9 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 61,
+      "heat": 54,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "newsUrl": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1796582340000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    },
+    {
+      "id": "2026-12-07-02",
+      "title": "从rate聊起：普通投资者能学到什么",
+      "reason": "热度 52（温热）；7 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 52,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "rate",
+      "newsTitle": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "newsUrl": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1796582460000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    },
+    {
+      "id": "2026-12-07-03",
+      "title": "深聊丨加息之后，钱会往哪去？",
+      "reason": "热度 52（温热）；22 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 52,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "加息",
+      "newsTitle": "财联社12月7日电，欧洲央行Moulin表示，12月加息“可能有必要”。",
+      "newsUrl": "https://www.cls.cn/detail/2554191",
+      "source": "财联社电报",
+      "publishedAt": 1796581545000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    },
+    {
+      "id": "2026-12-07-04",
+      "title": "美联储的另一面：那些被忽略的长期变量",
+      "reason": "热度 40（温热）；4 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 46,
+      "heat": 40,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "特朗普敦促美联储大幅降息",
+      "newsUrl": "https://www.cls.cn/detail/2554176",
+      "source": "财联社电报",
+      "publishedAt": 1796570201000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    },
+    {
+      "id": "2026-12-07-05",
+      "title": "从fed聊起：普通投资者能学到什么",
+      "reason": "热度 38（平静）；5 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 45,
+      "heat": 38,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "Stocks face two big headaches: fresh AI doubts and the Fed&#x2019;s next decision on interest rates",
+      "newsUrl": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1796565600000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    },
+    {
+      "id": "2026-12-07-06",
+      "title": "深聊丨汇率之后，钱会往哪去？",
+      "reason": "热度 39（平静）；12 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 39,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "汇率",
+      "newsTitle": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”",
+      "newsUrl": "https://wallstreetcn.com/articles/3787449",
+      "source": "华尔街见闻",
+      "publishedAt": 1796539069000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    },
+    {
+      "id": "2026-12-07-07",
+      "title": "从宏观政策聊起：普通投资者能学到什么",
+      "reason": "热度 35（平静）；15 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 35,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "普京：统俄党应坚持务实发展道路",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1796582015000,
+      "firstSeenAt": "2026-12-06T18:47:47.202Z",
+      "lastSeenAt": "2026-12-06T18:47:47.202Z"
+    }
+  ]
+}
