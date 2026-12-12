@@ -1,8 +1,9 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T22:12:43.933Z",
+  "generatedAt": "2026-12-12T15:46:14.993Z",
   "snapshots": [
-    "06:12"
+    "06:12",
+    "23:46"
   ],
   "topics": [
     {
@@ -26,7 +27,7 @@
       "source": "金十数据",
       "publishedAt": 1797026844000,
       "firstSeenAt": "2026-12-11T22:12:43.933Z",
-      "lastSeenAt": "2026-12-11T22:12:43.933Z"
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
     },
     {
       "id": "2026-12-12-02",
@@ -71,10 +72,33 @@
       "source": "金十数据",
       "publishedAt": 1797025525000,
       "firstSeenAt": "2026-12-11T22:12:43.933Z",
-      "lastSeenAt": "2026-12-11T22:12:43.933Z"
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
     },
     {
       "id": "2026-12-12-04",
+      "title": "深聊丨标普之后，钱会往哪去？",
+      "reason": "热度 68（热门）；46 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步微博快讯；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "A",
+      "score": 63,
+      "heat": 68,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "标普",
+      "newsTitle": "机构：美股银行股跌入熊市，市场和经济面临新的风险",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797087613000,
+      "firstSeenAt": "2026-12-11T22:12:43.933Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-05",
       "title": "从人民币聊起：普通投资者能学到什么",
       "reason": "热度 56（温热）；5 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
       "category": "宏观政策",
@@ -96,7 +120,29 @@
       "lastSeenAt": "2026-12-11T22:12:43.933Z"
     },
     {
-      "id": "2026-12-12-05",
+      "id": "2026-12-12-06",
+      "title": "从财政聊起：普通投资者能学到什么",
+      "reason": "热度 58（温热）；46 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 62,
+      "heat": 58,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "财政",
+      "newsTitle": "国内新闻 1. 2026年贺岁档总票房破6亿元。 2. 塞军工厂爆炸波及邻近中企，20余...",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797087662000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-07",
       "title": "一张图看懂黄金这波行情的驱动因子",
       "reason": "热度 62（热门）；12 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 微博快讯，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
       "category": "大宗商品",
@@ -119,7 +165,7 @@
       "lastSeenAt": "2026-12-11T22:12:43.933Z"
     },
     {
-      "id": "2026-12-12-06",
+      "id": "2026-12-12-08",
       "title": "fed的另一面：那些被忽略的长期变量",
       "reason": "热度 60（热门）；32 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
       "category": "宏观政策",
@@ -139,10 +185,10 @@
       "source": "MarketWatch",
       "publishedAt": 1797025260000,
       "firstSeenAt": "2026-12-11T22:12:43.933Z",
-      "lastSeenAt": "2026-12-11T22:12:43.933Z"
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
     },
     {
-      "id": "2026-12-12-07",
+      "id": "2026-12-12-09",
       "title": "美元的另一面：那些被忽略的长期变量",
       "reason": "热度 53（温热）；15 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
       "category": "宏观政策",
@@ -164,7 +210,7 @@
       "lastSeenAt": "2026-12-11T22:12:43.933Z"
     },
     {
-      "id": "2026-12-12-08",
+      "id": "2026-12-12-10",
       "title": "微软的另一面：那些被忽略的长期变量",
       "reason": "热度 49（温热）；26 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「美股」主线，贴合全球受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
       "category": "美股",
@@ -183,10 +229,10 @@
       "source": "金十数据",
       "publishedAt": 1797025595000,
       "firstSeenAt": "2026-12-11T22:12:43.933Z",
-      "lastSeenAt": "2026-12-11T22:12:43.933Z"
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
     },
     {
-      "id": "2026-12-12-09",
+      "id": "2026-12-12-11",
       "title": "从监管聊起：普通投资者能学到什么",
       "reason": "热度 50（温热）；11 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
       "category": "监管地缘",
@@ -208,9 +254,75 @@
       "lastSeenAt": "2026-12-11T22:12:43.933Z"
     },
     {
-      "id": "2026-12-12-10",
-      "title": "深聊丨标普之后，钱会往哪去？",
-      "reason": "热度 52（温热）；1 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "id": "2026-12-12-12",
+      "title": "深聊丨国债之后，钱会往哪去？",
+      "reason": "热度 41（温热）；1 小时内事件，仍在发酵窗口；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 41,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "国债",
+      "newsTitle": "上海发布\"十五五\"金融规划：2030年建成人民币资产全球配置中心",
+      "newsUrl": "https://wallstreetcn.com/articles/3787966",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1797086115000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-13",
+      "title": "rate的另一面：那些被忽略的长期变量",
+      "reason": "热度 42（温热）；1 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 42,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "rate",
+      "newsTitle": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
+      "newsUrl": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797085800000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-14",
+      "title": "深聊丨tech之后，钱会往哪去？",
+      "reason": "热度 34（平静）；2 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 34,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "tech",
+      "newsTitle": "The next stock-market winners are already revealing themselves. Here&#x2019;s where to look.",
+      "newsUrl": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797082200000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-15",
+      "title": "从dow聊起：普通投资者能学到什么",
+      "reason": "热度 37（平静）；1 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
       "category": "美股",
       "region": "美国",
       "platforms": [
@@ -218,16 +330,103 @@
         "短视频快评"
       ],
       "grade": "B",
-      "score": 51,
-      "heat": 52,
+      "score": 41,
+      "heat": 37,
       "angle": "财报/估值与市场情绪",
-      "keyword": "标普",
-      "newsTitle": "美股三大指数收盘涨跌不一 费城半导体指数大涨超4%",
-      "newsUrl": "https://www.cls.cn/detail/2560342",
+      "keyword": "dow",
+      "newsTitle": "Congress avoided a government shutdown &#x2014; but get ready for new budget battles next year",
+      "newsUrl": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797085380000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-16",
+      "title": "从大模型聊起：普通投资者能学到什么",
+      "reason": "热度 33（平静）；2 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 33,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "大模型",
+      "newsTitle": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
+      "newsUrl": "https://www.cls.cn/detail/2560547",
       "source": "财联社电报",
-      "publishedAt": 1797022828000,
-      "firstSeenAt": "2026-12-11T22:12:43.933Z",
-      "lastSeenAt": "2026-12-11T22:12:43.933Z"
+      "publishedAt": 1797083090000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-17",
+      "title": "从宏观政策聊起：普通投资者能学到什么",
+      "reason": "热度 33（平静）；17 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 38,
+      "heat": 33,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
+      "newsUrl": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797089400000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-18",
+      "title": "etf的另一面：那些被忽略的长期变量",
+      "reason": "热度 33（平静）；1 小时内事件，仍在发酵窗口；属「加密货币」主线，贴合美盘受众；建议首发 播客；适合 40 分钟对谈展开，嘉宾可从机构化进程与链上数据切入。",
+      "category": "加密货币",
+      "region": "美国",
+      "platforms": [
+        "播客"
+      ],
+      "grade": "B",
+      "score": 38,
+      "heat": 33,
+      "angle": "机构化进程与链上数据",
+      "keyword": "etf",
+      "newsTitle": "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
+      "newsUrl": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797085320000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
+    },
+    {
+      "id": "2026-12-12-19",
+      "title": "天然气异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 32（平静）；1 小时内事件，仍在发酵窗口；属「大宗商品」主线，贴合国内盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "中国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 37,
+      "heat": 32,
+      "angle": "供需格局与价格弹性",
+      "keyword": "天然气",
+      "newsTitle": "俄军称打击乌军多处交通和能源设施",
+      "newsUrl": "https://www.cls.cn/detail/2560557",
+      "source": "财联社电报",
+      "publishedAt": 1797086460000,
+      "firstSeenAt": "2026-12-12T15:46:14.993Z",
+      "lastSeenAt": "2026-12-12T15:46:14.993Z"
     }
   ]
 }
