@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T14:40:56.324Z",
+  "snapshots": [
+    "22:40"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-13-01",
+      "title": "加息落地，对 A 股/美股意味着什么？一文看懂传导链条",
+      "reason": "热度 81（爆发）；10 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 微博快讯，同步公众号深度。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "微博快讯",
+        "公众号深度",
+        "短视频快评"
+      ],
+      "grade": "A",
+      "score": 75,
+      "heat": 81,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "加息",
+      "newsTitle": "日本央行加息已被充分定价，日元能否摆脱低位要看......",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797172263000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-02",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 62（热门）；27 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 62,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "【公告全知道】华为昇腾+华为鲲鹏+云计算+算力租赁+AI应用！公司成为昇腾认证级应用软件伙伴",
+      "newsUrl": "https://www.cls.cn/detail/2560718",
+      "source": "财联社电报",
+      "publishedAt": 1797171256000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-03",
+      "title": "深聊丨美元之后，钱会往哪去？",
+      "reason": "热度 48（温热）；30 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 48,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "定价文件显示，卡塔尔将1月海运原油官方售价（OSP）定为较阿曼/迪拜原油均价每桶贴水11美元，陆上原油官方售价定为较阿曼/迪拜均价每桶贴水10.5美元。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797171097000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-04",
+      "title": "关税的另一面：那些被忽略的长期变量",
+      "reason": "热度 49（温热）；15 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 52,
+      "heat": 49,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "关税",
+      "newsTitle": "美贸易代表：越南将把美国工业品关税降至零",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797171983000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-05",
+      "title": "深聊丨美联储之后，钱会往哪去？",
+      "reason": "热度 49（温热）；1 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 49,
+      "heat": 49,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "【风口研报·洞察】GPT-6.3 Astra取得机器人测试96分，模型在长程任务自主执行和纠错能力上明显增强，为端侧部署和规模化应用提供条件；美联储降息的时机与条件",
+      "newsUrl": "https://www.cls.cn/detail/2560695",
+      "source": "财联社电报",
+      "publishedAt": 1797169289000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-06",
+      "title": "欧盟的另一面：那些被忽略的长期变量",
+      "reason": "热度 48（温热）；12 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 49,
+      "heat": 48,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "欧盟",
+      "newsTitle": "欧盟委员会主席冯德莱恩：与以色列新任总理加迪·埃森科特进行了通话，祝贺其当选。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797172177000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-07",
+      "title": "从fed聊起：普通投资者能学到什么",
+      "reason": "热度 43（温热）；41 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 45,
+      "heat": 43,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "Markets fear tighter Fed policy will choke economic growth. These gauges show it&#x2019;s already happening.",
+      "newsUrl": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797170400000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-08",
+      "title": "人民币的另一面：那些被忽略的长期变量",
+      "reason": "热度 42（温热）；41 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 42,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "人民币",
+      "newsTitle": "拼多多创始人黄峥拟减持，涉及股份市值约5.81亿元",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797170406000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-09",
+      "title": "oil异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 42（温热）；1 小时内事件，仍在发酵窗口；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 42,
+      "angle": "供需格局与价格弹性",
+      "keyword": "oil",
+      "newsTitle": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "newsUrl": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "source": "CNBC",
+      "publishedAt": 1797169254000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-10",
+      "title": "s&p的另一面：那些被忽略的长期变量",
+      "reason": "热度 37（平静）；1 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 37,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "s&p",
+      "newsTitle": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+      "newsUrl": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
+      "source": "CNBC",
+      "publishedAt": 1797168656000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    },
+    {
+      "id": "2026-12-13-11",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 34（平静）；22 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 39,
+      "heat": 34,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "中国地震台网自动测定：12月13日22时17分在山东济宁市邹城市附近（北纬35.42度，东经117.20度）发生3.3级左右地震，最终结果以正式速报为准。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797171555000,
+      "firstSeenAt": "2026-12-13T14:40:56.324Z",
+      "lastSeenAt": "2026-12-13T14:40:56.324Z"
+    }
+  ]
+}
