@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T16:11:13.051Z",
+  "snapshots": [
+    "00:11"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-17-01",
+      "title": "央行落地，对 A 股/美股意味着什么？一文看懂传导链条",
+      "reason": "热度 80（爆发）；12 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 微博快讯，同步公众号深度。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "微博快讯",
+        "公众号深度",
+        "短视频快评"
+      ],
+      "grade": "A",
+      "score": 77,
+      "heat": 80,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "央行",
+      "newsTitle": "今日重点关注的财经数据与事件：2026年12月17日 周四",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797436800000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-02",
+      "title": "拆解ai：产业链谁最受益？",
+      "reason": "热度 74（热门）；14 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 公众号深度，同步微博快讯。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "公众号深度",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "A",
+      "score": 75,
+      "heat": 74,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "报道：OpenAI上市前融资遇阻，部分银行不愿扩大信贷敞口",
+      "newsUrl": "https://wallstreetcn.com/articles/3788274",
+      "source": "华尔街见闻",
+      "publishedAt": 1797436650000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-03",
+      "title": "黄金异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 64（热门）；12 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 微博快讯，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "微博快讯",
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 64,
+      "angle": "供需格局与价格弹性",
+      "keyword": "黄金",
+      "newsTitle": "现货黄金失守3620美元/盎司，日内跌幅2.28%。现货白银日内跌超3.00%，现报41.48美元/盎司。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797436780000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-04",
+      "title": "从美元聊起：普通投资者能学到什么",
+      "reason": "热度 55（温热）；7 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 62,
+      "heat": 55,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "谷歌(GOOG.O)：Gemini Titanium定价为每百万输入次元6美元，每百万输出次元30美元。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797437075000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-05",
+      "title": "利率的另一面：那些被忽略的长期变量",
+      "reason": "热度 54（温热）；21 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 61,
+      "heat": 54,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "利率",
+      "newsTitle": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
+      "newsUrl": "https://wallstreetcn.com/articles/3788276",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1797436239000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-06",
+      "title": "深聊丨谷歌之后，钱会往哪去？",
+      "reason": "热度 52（温热）；9 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「美股」主线，贴合全球受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 52,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "谷歌",
+      "newsTitle": "谷歌(GOOG.O)：通过新的Fairwind Beacon层级，已获批合作伙伴可使用Titanium。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797436944000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-07",
+      "title": "从关税聊起：普通投资者能学到什么",
+      "reason": "热度 58（温热）；20 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 56,
+      "heat": 58,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "关税",
+      "newsTitle": "欧盟与印度正式签署贸易协定，降低对美依赖",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797436317000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-08",
+      "title": "芯片的另一面：那些被忽略的长期变量",
+      "reason": "热度 57（温热）；1 小时内事件，仍在发酵窗口；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 57,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "芯片",
+      "newsTitle": "美光涨超7%！与苹果达成85亿美元存储芯片合作协议",
+      "newsUrl": "https://wallstreetcn.com/articles/3788270",
+      "source": "华尔街见闻",
+      "publishedAt": 1797433596000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-09",
+      "title": "pmi的另一面：那些被忽略的长期变量",
+      "reason": "热度 51（温热）；28 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 51,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "pmi",
+      "newsTitle": "美国制造业数据疲软：12月PMI创十个月新低，11月工厂产出意外下滑",
+      "newsUrl": "https://wallstreetcn.com/articles/3788273",
+      "source": "华尔街见闻",
+      "publishedAt": 1797435808000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-10",
+      "title": "从cpi聊起：普通投资者能学到什么",
+      "reason": "热度 50（温热）；9 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 53,
+      "heat": 50,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "cpi",
+      "newsTitle": "俄罗斯统计局：俄罗斯11月CPI环比上涨0.81%，市场调查预期为环比上涨0.8%。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797436929000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-11",
+      "title": "深聊丨nvidia之后，钱会往哪去？",
+      "reason": "热度 52（温热）；17 分钟内新鲜事件，时效性强；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 52,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "nvidia",
+      "newsTitle": "Nvidia&#x2019;s stock rallies, but the company&#x2019;s challenges are mounting",
+      "newsUrl": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797436500000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    },
+    {
+      "id": "2026-12-17-12",
+      "title": "从s&p聊起：普通投资者能学到什么",
+      "reason": "热度 51（温热）；7 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 51,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "s&p",
+      "newsTitle": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+      "newsUrl": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "publishedAt": 1797437064000,
+      "firstSeenAt": "2026-12-16T16:11:13.051Z",
+      "lastSeenAt": "2026-12-16T16:11:13.051Z"
+    }
+  ]
+}
