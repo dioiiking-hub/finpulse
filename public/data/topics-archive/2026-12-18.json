@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T16:45:25.779Z",
+  "snapshots": [
+    "00:45"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-18-01",
+      "title": "从加息聊起：普通投资者能学到什么",
+      "reason": "热度 68（热门）；11 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 68,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "加息",
+      "newsTitle": "市场加大对英国央行加息的押注；倾向于认为明年将有三次25个基点的加息。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797525299000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-02",
+      "title": "利率的另一面：那些被忽略的长期变量",
+      "reason": "热度 68（热门）；12 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 68,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "利率",
+      "newsTitle": "美国至12月17日8周国债竞拍-得标利率配置百分比 55.45%，前值3.15%。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797525212000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-03",
+      "title": "原油异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 69（热门）；7 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 微博快讯，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "微博快讯",
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "A",
+      "score": 69,
+      "heat": 69,
+      "angle": "供需格局与价格弹性",
+      "keyword": "原油",
+      "newsTitle": "WTI原油日内涨4%，现报81.81美元/桶；布油涨3.44%，现报89.43美元/桶。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797525488000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-04",
+      "title": "ai的另一面：那些被忽略的长期变量",
+      "reason": "热度 66（热门）；19 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 69,
+      "heat": 66,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "How to protect your money and data from AI threats — and prepare for outages",
+      "newsUrl": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
+      "source": "CNBC",
+      "publishedAt": 1797524782000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-05",
+      "title": "从fed聊起：普通投资者能学到什么",
+      "reason": "热度 66（热门）；18 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 66,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "newsUrl": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "source": "CNBC",
+      "publishedAt": 1797524851000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-06",
+      "title": "降息的另一面：那些被忽略的长期变量",
+      "reason": "热度 58（温热）；47 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 58,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "降息",
+      "newsTitle": "银保分红险的“快钱”时代落幕",
+      "newsUrl": "https://wallstreetcn.com/articles/3788368",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1797523118000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-07",
+      "title": "深聊丨美联储之后，钱会往哪去？",
+      "reason": "热度 60（热门）；33 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 60,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "彼得森：金融体系最大风险是美联储“强化版 Venmo”，日均交易5万亿美元",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmh0850918.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797523985000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-08",
+      "title": "从国债聊起：普通投资者能学到什么",
+      "reason": "热度 59（温热）；42 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 62,
+      "heat": 59,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "国债",
+      "newsTitle": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmh0845996.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797523436000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-09",
+      "title": "从英伟达聊起：普通投资者能学到什么",
+      "reason": "热度 57（温热）；7 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 61,
+      "heat": 57,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "英伟达",
+      "newsTitle": "美国商务部长卢特尼克：从未与英伟达(NVDA.O)CEO黄仁勋讨论过商务部调查事宜。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797525526000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-10",
+      "title": "深聊丨法案之后，钱会往哪去？",
+      "reason": "热度 54（温热）；11 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 59,
+      "heat": 54,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "法案",
+      "newsTitle": "美国参议院扫清最后程序障碍，即将就农业法案通过进行表决。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797525251000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-11",
+      "title": "就业的另一面：那些被忽略的长期变量",
+      "reason": "热度 52（温热）；29 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 52,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "就业",
+      "newsTitle": "美光宣布在纽约制造业投资250亿美元，股价上涨3.6%",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmma6314831.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797524220000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    },
+    {
+      "id": "2026-12-18-12",
+      "title": "oil之后，哪些资产会被重新定价？",
+      "reason": "热度 55（温热）；41 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 55,
+      "angle": "供需格局与价格弹性",
+      "keyword": "oil",
+      "newsTitle": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "newsUrl": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "source": "CNBC",
+      "publishedAt": 1797523478000,
+      "firstSeenAt": "2026-12-17T16:45:25.779Z",
+      "lastSeenAt": "2026-12-17T16:45:25.779Z"
+    }
+  ]
+}
