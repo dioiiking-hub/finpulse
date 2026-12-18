@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T16:24:13.801Z",
+  "snapshots": [
+    "00:24"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-19-01",
+      "title": "深聊丨ai之后，钱会往哪去？",
+      "reason": "热度 69（热门）；2 分钟内新鲜事件，时效性强；6 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 69,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "2027年铜价预测：金属市场的AI交易能否反弹？",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqka5893853.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797610938000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-02",
+      "title": "从央行聊起：普通投资者能学到什么",
+      "reason": "热度 69（热门）；9 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 69,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "央行",
+      "newsTitle": "土耳其央行：只要不与通胀回落进程相冲突，2027年将继续实施积累国际储备的战略。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797610541000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-03",
+      "title": "通胀的另一面：那些被忽略的长期变量",
+      "reason": "热度 68（热门）；5 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 71,
+      "heat": 68,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "通胀",
+      "newsTitle": "美国国债势将六年内第五次跑输现金 创逾40年来最差相对表现",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqkh0595110.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797610793000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-04",
+      "title": "从美联储聊起：普通投资者能学到什么",
+      "reason": "热度 61（热门）；30 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 66,
+      "heat": 61,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "纽约联储主席威廉姆斯称：AI驱动的通胀可能需要更高利率",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqqiz1183225.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797609259000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-05",
+      "title": "英伟达的另一面：那些被忽略的长期变量",
+      "reason": "热度 66（热门）；10 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 66,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "英伟达",
+      "newsTitle": "三星电机启动英伟达Rubin GPU封装基板样品 计划明年下半年量产",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1195844.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797610462000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-06",
+      "title": "从纳斯达克聊起：普通投资者能学到什么",
+      "reason": "热度 60（热门）；34 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「美股」主线，贴合国内盘受众；建议首发 播客，同步微博快讯；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 60,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "纳斯达克",
+      "newsTitle": "美股冲高 三大指数均涨超1%",
+      "newsUrl": "https://www.cls.cn/detail/2566627",
+      "source": "财联社电报",
+      "publishedAt": 1797609044000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-07",
+      "title": "原油异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 60（热门）；14 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合全球受众；建议首发 微博快讯，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "全球",
+      "platforms": [
+        "微博快讯",
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 60,
+      "angle": "供需格局与价格弹性",
+      "keyword": "原油",
+      "newsTitle": "高盛拆解最新期权信号，原油暴涨风险是否已经升温？",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797610221000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    },
+    {
+      "id": "2026-12-19-08",
+      "title": "深聊丨dow之后，钱会往哪去？",
+      "reason": "热度 57（温热）；33 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 57,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "Why Micron&#x2019;s stock is sliding after earnings &#x2014;&#xa0;and weighing down the broader AI trade",
+      "newsUrl": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797609060000,
+      "firstSeenAt": "2026-12-18T16:24:13.801Z",
+      "lastSeenAt": "2026-12-18T16:24:13.801Z"
+    }
+  ]
+}
