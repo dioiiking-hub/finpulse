@@ -1,12 +1,59 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T06:46:17.124Z",
+  "generatedAt": "2026-12-20T15:44:28.253Z",
   "snapshots": [
-    "14:46"
+    "14:46",
+    "23:44"
   ],
   "topics": [
     {
       "id": "2026-12-20-01",
+      "title": "深聊丨监管之后，钱会往哪去？",
+      "reason": "热度 78（热门）；12 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 73,
+      "heat": 78,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "监管",
+      "newsTitle": "美媒：美参议院通过一项强有力的出口管制方案",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797780785000,
+      "firstSeenAt": "2026-12-20T06:46:17.124Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-02",
+      "title": "拆解ai：产业链谁最受益？",
+      "reason": "热度 70（热门）；4 分钟内新鲜事件，时效性强；7 家信源共振报道，确定性高；属「科技AI」主线，贴合全球受众；建议首发 公众号深度，同步微博快讯。",
+      "category": "科技AI",
+      "region": "全球",
+      "platforms": [
+        "公众号深度",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "A",
+      "score": 72,
+      "heat": 70,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "马斯克：就Grok而言，所谓的“基于你的数据进行训练”，其实就是指，当Bot出错时，能够明确该如何进行修正。这就像特斯拉的FSD（全自动驾驶）一样，我们并不需要...",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797781256000,
+      "firstSeenAt": "2026-12-20T06:46:17.124Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-03",
       "title": "深聊丨存储之后，钱会往哪去？",
       "reason": "热度 56（温热）；36 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「科技AI」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
       "category": "科技AI",
@@ -28,7 +75,7 @@
       "lastSeenAt": "2026-12-20T06:46:17.124Z"
     },
     {
-      "id": "2026-12-20-02",
+      "id": "2026-12-20-04",
       "title": "从sec聊起：普通投资者能学到什么",
       "reason": "热度 50（温热）；30 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
       "category": "监管地缘",
@@ -50,29 +97,29 @@
       "lastSeenAt": "2026-12-20T06:46:17.124Z"
     },
     {
-      "id": "2026-12-20-03",
-      "title": "ai的另一面：那些被忽略的长期变量",
-      "reason": "热度 41（温热）；43 分钟内新鲜事件，时效性强；6 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
-      "category": "科技AI",
-      "region": "中国",
+      "id": "2026-12-20-05",
+      "title": "深聊丨标普之后，钱会往哪去？",
+      "reason": "热度 52（温热）；47 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
       "platforms": [
         "播客",
-        "公众号深度"
+        "短视频快评"
       ],
       "grade": "B",
-      "score": 52,
-      "heat": 41,
-      "angle": "技术突破 → 产业链受益顺序",
-      "keyword": "ai",
-      "newsTitle": "长三角地区外贸连续21个月保持增长",
-      "newsUrl": "https://www.cls.cn/detail/2566969",
-      "source": "财联社电报",
-      "publishedAt": 1797746602000,
-      "firstSeenAt": "2026-12-20T06:46:17.124Z",
-      "lastSeenAt": "2026-12-20T06:46:17.124Z"
+      "score": 51,
+      "heat": 52,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "标普",
+      "newsTitle": "标普500指数即将创造历史？二战以来或首次出现这一走势",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797778670000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
     },
     {
-      "id": "2026-12-20-04",
+      "id": "2026-12-20-06",
       "title": "深聊丨美联储之后，钱会往哪去？",
       "reason": "热度 44（温热）；4 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
       "category": "宏观政策",
@@ -94,7 +141,29 @@
       "lastSeenAt": "2026-12-20T06:46:17.124Z"
     },
     {
-      "id": "2026-12-20-05",
+      "id": "2026-12-20-07",
+      "title": "深聊丨s&p之后，钱会往哪去？",
+      "reason": "热度 43（温热）；44 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 48,
+      "heat": 43,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "s&p",
+      "newsTitle": "How Micron morphed into one of America&#x2019;s biggest moneymakers &#x2014; in three charts",
+      "newsUrl": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797778860000,
+      "firstSeenAt": "2026-12-20T06:46:17.124Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-08",
       "title": "从a股聊起：普通投资者能学到什么",
       "reason": "热度 42（温热）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「A股港股」主线，贴合国内盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从资金面 + 产业主线切入。",
       "category": "A股港股",
@@ -116,7 +185,7 @@
       "lastSeenAt": "2026-12-20T06:46:17.124Z"
     },
     {
-      "id": "2026-12-20-06",
+      "id": "2026-12-20-09",
       "title": "深聊丨宏观政策之后，钱会往哪去？",
       "reason": "热度 41（温热）；49 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
       "category": "宏观政策",
@@ -135,12 +204,34 @@
       "source": "金十数据",
       "publishedAt": 1797746249000,
       "firstSeenAt": "2026-12-20T06:46:17.124Z",
-      "lastSeenAt": "2026-12-20T06:46:17.124Z"
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
     },
     {
-      "id": "2026-12-20-07",
-      "title": "监管的另一面：那些被忽略的长期变量",
-      "reason": "热度 36（平静）；27 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "id": "2026-12-20-10",
+      "title": "从通胀聊起：普通投资者能学到什么",
+      "reason": "热度 40（温热）；2 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 43,
+      "heat": 40,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "通胀",
+      "newsTitle": "下周资本市场大事提醒：中国LPR、工业利润发布 美股节前迎通胀考验",
+      "newsUrl": "https://www.cls.cn/detail/2567084",
+      "source": "财联社电报",
+      "publishedAt": 1797774825000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-11",
+      "title": "从证监会聊起：普通投资者能学到什么",
+      "reason": "热度 36（平静）；2 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
       "category": "监管地缘",
       "region": "中国",
       "platforms": [
@@ -148,19 +239,63 @@
         "公众号深度"
       ],
       "grade": "B",
-      "score": 40,
+      "score": 43,
       "heat": 36,
       "angle": "政策博弈的影响矩阵",
-      "keyword": "监管",
-      "newsTitle": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
-      "newsUrl": "https://www.cls.cn/detail/2566976",
+      "keyword": "证监会",
+      "newsTitle": "艾布鲁：向参股公司中昊芯英发函主张投资回购权利",
+      "newsUrl": "https://www.cls.cn/detail/2567087",
       "source": "财联社电报",
-      "publishedAt": 1797747600000,
-      "firstSeenAt": "2026-12-20T06:46:17.124Z",
-      "lastSeenAt": "2026-12-20T06:46:17.124Z"
+      "publishedAt": 1797775978000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
     },
     {
-      "id": "2026-12-20-08",
+      "id": "2026-12-20-12",
+      "title": "美元的另一面：那些被忽略的长期变量",
+      "reason": "热度 38（平静）；54 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 38,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797778252000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-13",
+      "title": "深聊丨fed之后，钱会往哪去？",
+      "reason": "热度 38（平静）；1 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 38,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+      "newsUrl": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+      "source": "CNBC",
+      "publishedAt": 1797777001000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-14",
       "title": "深聊丨算力之后，钱会往哪去？",
       "reason": "热度 35（平静）；28 分钟内新鲜事件，时效性强；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
       "category": "科技AI",
@@ -182,7 +317,51 @@
       "lastSeenAt": "2026-12-20T06:46:17.124Z"
     },
     {
-      "id": "2026-12-20-09",
+      "id": "2026-12-20-15",
+      "title": "从dow聊起：普通投资者能学到什么",
+      "reason": "热度 36（平静）；3 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 36,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
+      "newsUrl": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797771600000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-16",
+      "title": "meta的另一面：那些被忽略的长期变量",
+      "reason": "热度 34（平静）；40 分钟内新鲜事件，时效性强；属「美股」主线，贴合国内盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 39,
+      "heat": 34,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "meta",
+      "newsTitle": "财联社12月20日电，Meta表示将在以色列的WhatsApp上恢复Instinct。",
+      "newsUrl": "https://www.cls.cn/detail/2567113",
+      "source": "财联社电报",
+      "publishedAt": 1797779066000,
+      "firstSeenAt": "2026-12-20T15:44:28.253Z",
+      "lastSeenAt": "2026-12-20T15:44:28.253Z"
+    },
+    {
+      "id": "2026-12-20-17",
       "title": "深聊丨加密之后，钱会往哪去？",
       "reason": "热度 31（平静）；55 分钟内新鲜事件，时效性强；属「加密货币」主线，贴合国内盘受众；建议首发 播客；适合 40 分钟对谈展开，嘉宾可从机构化进程与链上数据切入。",
       "category": "加密货币",
@@ -199,28 +378,6 @@
       "newsUrl": "https://www.cls.cn/detail/2566965",
       "source": "财联社电报",
       "publishedAt": 1797745892000,
-      "firstSeenAt": "2026-12-20T06:46:17.124Z",
-      "lastSeenAt": "2026-12-20T06:46:17.124Z"
-    },
-    {
-      "id": "2026-12-20-10",
-      "title": "从s&p聊起：普通投资者能学到什么",
-      "reason": "热度 28（平静）；16 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
-      "category": "美股",
-      "region": "美国",
-      "platforms": [
-        "播客",
-        "短视频快评"
-      ],
-      "grade": "B",
-      "score": 35,
-      "heat": 28,
-      "angle": "财报/估值与市场情绪",
-      "keyword": "s&p",
-      "newsTitle": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-      "newsUrl": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-      "source": "CNBC",
-      "publishedAt": 1797689834000,
       "firstSeenAt": "2026-12-20T06:46:17.124Z",
       "lastSeenAt": "2026-12-20T06:46:17.124Z"
     }
