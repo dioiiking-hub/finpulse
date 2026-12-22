@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T17:37:42.196Z",
+  "snapshots": [
+    "01:37"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-23-01",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 66（热门）；8 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 67,
+      "heat": 66,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "Nvidia and other chip stocks slide after the Match Act passes. China&#x2019;s next move is the big question.",
+      "newsUrl": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1797960600000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-02",
+      "title": "深聊丨美股之后，钱会往哪去？",
+      "reason": "热度 66（热门）；7 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合全球受众；建议首发 播客，同步微博快讯；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 66,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "美股",
+      "newsTitle": "金十图示：2026年12月22日（周二）热门中概股行情一览（美股盘中）",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797960681000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-03",
+      "title": "标普的另一面：那些被忽略的长期变量",
+      "reason": "热度 57（温热）；10 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 57,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "标普",
+      "newsTitle": "花旗：标普500反弹后投资者仍看空",
+      "newsUrl": "https://wallstreetcn.com/livenews/3219285",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1797960507000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-04",
+      "title": "深聊丨纳斯达克之后，钱会往哪去？",
+      "reason": "热度 57（温热）；52 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 57,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "纳斯达克",
+      "newsTitle": "网络安全ETF本月跑赢大盘",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcn0808008.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797957979000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-05",
+      "title": "加息的另一面：那些被忽略的长期变量",
+      "reason": "热度 65（热门）；10 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 61,
+      "heat": 65,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "加息",
+      "newsTitle": "花旗：维持日央行每一季度加息一次的预期，但这一情况下可能加速",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797960502000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-06",
+      "title": "通胀的另一面：那些被忽略的长期变量",
+      "reason": "热度 56（温热）；53 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 60,
+      "heat": 56,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "通胀",
+      "newsTitle": "欧洲债市：通胀风险令欧债承压 法德利差扩大",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcc7017055.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797957883000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-07",
+      "title": "深聊丨国债之后，钱会往哪去？",
+      "reason": "热度 54（温热）；22 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 59,
+      "heat": 54,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "国债",
+      "newsTitle": "周三（8月6日）欧市尾盘，英国10年期国债收益率涨0.7个基点，报5.034%。 两年期英债收益率涨0.4个基点，报4.666%。 30年期英债收益率涨0.5个基点，50年期英债收...",
+      "newsUrl": "https://wallstreetcn.com/livenews/3219282",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1797959733000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-08",
+      "title": "深聊丨利率之后，钱会往哪去？",
+      "reason": "热度 51（温热）；1 小时内事件，仍在发酵窗口；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 51,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "利率",
+      "newsTitle": "财联社12月23日电，美国财政部拍卖六周期国债，得标利率4.22%；拍卖52周期国债，得标利率4.515%。",
+      "newsUrl": "https://www.cls.cn/detail/2569510",
+      "source": "财联社电报",
+      "publishedAt": 1797957148000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-09",
+      "title": "美元的另一面：那些被忽略的长期变量",
+      "reason": "热度 53（温热）；7 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 52,
+      "heat": 53,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "现货钯金回落至900美元/盎司下方，日内跌1.93%。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797960678000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-10",
+      "title": "深聊丨fed之后，钱会往哪去？",
+      "reason": "热度 53（温热）；8 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 52,
+      "heat": 53,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
+      "newsUrl": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+      "source": "CNBC",
+      "publishedAt": 1797960588000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-11",
+      "title": "从sec聊起：普通投资者能学到什么",
+      "reason": "热度 52（温热）；2 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 52,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "sec",
+      "newsTitle": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+      "newsUrl": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "source": "CNBC",
+      "publishedAt": 1797960983000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-12",
+      "title": "一张图看懂黄金这波行情的驱动因子",
+      "reason": "热度 50（温热）；45 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 50,
+      "angle": "供需格局与价格弹性",
+      "keyword": "黄金",
+      "newsTitle": "黄金在2026年遭遇瓶颈 —— 策略师认为明年将走向何方",
+      "newsUrl": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcn0811295.shtml",
+      "source": "新浪滚动财经",
+      "publishedAt": 1797958359000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-13",
+      "title": "s&p的另一面：那些被忽略的长期变量",
+      "reason": "热度 46（温热）；19 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 47,
+      "heat": 46,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "s&p",
+      "newsTitle": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
+      "newsUrl": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source": "CNBC",
+      "publishedAt": 1797959972000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    },
+    {
+      "id": "2026-12-23-14",
+      "title": "深聊丨meta之后，钱会往哪去？",
+      "reason": "热度 46（温热）；19 分钟内新鲜事件，时效性强；属「美股」主线，贴合全球受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 47,
+      "heat": 46,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "meta",
+      "newsTitle": "市场消息：Meta Platforms(META.O)不能以《通信规范法》第230条为理由，要求法院驳回针对其广告欺骗行为的诉讼。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1797959931000,
+      "firstSeenAt": "2026-12-22T17:37:42.196Z",
+      "lastSeenAt": "2026-12-22T17:37:42.196Z"
+    }
+  ]
+}
