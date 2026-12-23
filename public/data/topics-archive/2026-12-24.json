@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T17:28:28.130Z",
+  "snapshots": [
+    "01:28"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-24-01",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 66（热门）；18 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 69,
+      "heat": 66,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "newsUrl": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "source": "CNBC",
+      "publishedAt": 1798045838000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-02",
+      "title": "深聊丨美联储之后，钱会往哪去？",
+      "reason": "热度 70（热门）；2 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "A",
+      "score": 64,
+      "heat": 70,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
+      "newsUrl": "https://wallstreetcn.com/articles/3788773",
+      "source": "华尔街见闻",
+      "publishedAt": 1798040020000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-03",
+      "title": "深聊丨就业之后，钱会往哪去？",
+      "reason": "热度 58（温热）；20 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 59,
+      "heat": 58,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "就业",
+      "newsTitle": "专访宁吉喆：房地产真正筑底，需要三个变量同时收敛，拐点信号则要盯四项硬指标",
+      "newsUrl": "https://wallstreetcn.com/articles/3788781",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1798045729000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-04",
+      "title": "从利率聊起：普通投资者能学到什么",
+      "reason": "热度 53（温热）；55 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 58,
+      "heat": 53,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "利率",
+      "newsTitle": "财联社12月24日电，美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
+      "newsUrl": "https://www.cls.cn/detail/2571010",
+      "source": "财联社电报",
+      "publishedAt": 1798043616000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-05",
+      "title": "天然气之后，哪些资产会被重新定价？",
+      "reason": "热度 50（温热）；29 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 56,
+      "heat": 50,
+      "angle": "供需格局与价格弹性",
+      "keyword": "天然气",
+      "newsTitle": "美国至12月18日当周EIA天然气库存 -1010亿立方英尺，预期-1020亿立方英尺，前值-550亿立方英尺。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1798045203000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-06",
+      "title": "谷歌的另一面：那些被忽略的长期变量",
+      "reason": "热度 52（温热）；10 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 54,
+      "heat": 52,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "谷歌",
+      "newsTitle": "美国参议员布卢门撒尔致函Meta Platforms、谷歌、OpenAI和SpaceXSI的首席执行官，警告不得对举报人进行报复。",
+      "newsUrl": "https://wallstreetcn.com/livenews/3219929",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798046340000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-07",
+      "title": "深聊丨标普之后，钱会往哪去？",
+      "reason": "热度 50（温热）；12 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 50,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "标普",
+      "newsTitle": "美银客户趁华尔街反弹抛售，对冲基金领衔卖出",
+      "newsUrl": "https://wallstreetcn.com/livenews/3219927",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798046199000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-08",
+      "title": "从inflation聊起：普通投资者能学到什么",
+      "reason": "热度 50（温热）；18 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 50,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "inflation",
+      "newsTitle": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+      "newsUrl": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "source": "CNBC",
+      "publishedAt": 1798045851000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-09",
+      "title": "sec的另一面：那些被忽略的长期变量",
+      "reason": "热度 47（温热）；12 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 48,
+      "heat": 47,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "sec",
+      "newsTitle": "&#x2018;Jarring&#x2019; new forecast shows Social Security&#x2019;s insolvency arriving even earlier in 2032, with deeper cuts",
+      "newsUrl": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798046220000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-10",
+      "title": "dow的另一面：那些被忽略的长期变量",
+      "reason": "热度 44（温热）；1 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 46,
+      "heat": 44,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "newsUrl": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "source": "CNBC",
+      "publishedAt": 1798042953000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-11",
+      "title": "深聊丨rate之后，钱会往哪去？",
+      "reason": "热度 43（温热）；59 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 45,
+      "heat": 43,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "rate",
+      "newsTitle": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "newsUrl": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "source": "CNBC",
+      "publishedAt": 1798043404000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    },
+    {
+      "id": "2026-12-24-12",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 42（温热）；30 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 42,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+      "newsUrl": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798045140000,
+      "firstSeenAt": "2026-12-23T17:28:28.130Z",
+      "lastSeenAt": "2026-12-23T17:28:28.130Z"
+    }
+  ]
+}
