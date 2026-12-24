@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T17:23:12.478Z",
+  "snapshots": [
+    "01:23"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-25-01",
+      "title": "深聊丨纳斯达克之后，钱会往哪去？",
+      "reason": "热度 63（热门）；3 小时内事件，仍在发酵窗口；4 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步微博快讯；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 67,
+      "heat": 63,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "纳斯达克",
+      "newsTitle": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
+      "newsUrl": "https://wallstreetcn.com/articles/3788839",
+      "source": "华尔街见闻",
+      "publishedAt": 1798123702000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-02",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 60（热门）；29 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 60,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
+      "newsUrl": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798131300000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-03",
+      "title": "从利率聊起：普通投资者能学到什么",
+      "reason": "热度 49（温热）；22 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 49,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "利率",
+      "newsTitle": "房地美：截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1798131669000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-04",
+      "title": "深聊丨meta之后，钱会往哪去？",
+      "reason": "热度 44（温热）；39 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 49,
+      "heat": 44,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "meta",
+      "newsTitle": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "newsUrl": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "source": "CNBC",
+      "publishedAt": 1798130644000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-05",
+      "title": "美股的另一面：那些被忽略的长期变量",
+      "reason": "热度 46（温热）；23 分钟内新鲜事件，时效性强；属「美股」主线，贴合国内盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 47,
+      "heat": 46,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "美股",
+      "newsTitle": "美股多只网络安全ETF盘中刷新历史纪录。 CIBR与HACK两只ETF均涨超1%，BUG ETF涨近2%，该ETF今年以来价格已经实现翻倍。 个股中，Fortinet、思科、派拓网络PANW、...",
+      "newsUrl": "https://wallstreetcn.com/livenews/3220527",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798131630000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-06",
+      "title": "深聊丨监管之后，钱会往哪去？",
+      "reason": "热度 41（温热）；3 小时内事件，仍在发酵窗口；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 41,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "监管",
+      "newsTitle": "美国出口管制“把整张桌子都掀了”！SemiAnalysis警告：东南亚最多近半数GPU或被抛售，全球设备商近400亿美元收入面临风险，美国AI建设也遭反噬......",
+      "newsUrl": "https://wallstreetcn.com/articles/3788847",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1798123169000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-07",
+      "title": "铜异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 37（平静）；16 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合国内盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "中国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 37,
+      "angle": "供需格局与价格弹性",
+      "keyword": "铜",
+      "newsTitle": "国际铜夜盘收跌0.02%，沪铜收涨0.49%，沪铝收跌1.42%，沪锌收涨0.75%，沪铅收涨0.36%，沪镍收跌0.02%，沪锡收涨1.04%。 氧化铝夜盘收跌0.38%，铝合金收跌1.81%。...",
+      "newsUrl": "https://wallstreetcn.com/livenews/3220530",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798132038000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-08",
+      "title": "从sec聊起：普通投资者能学到什么",
+      "reason": "热度 37（平静）；54 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 37,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "sec",
+      "newsTitle": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "newsUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798129800000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    },
+    {
+      "id": "2026-12-25-09",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 36（平静）；10 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 36,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "刚果民主共和国卫生部报告：本周强降雨在首都引发洪灾，造成115人死亡。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1798132409000,
+      "firstSeenAt": "2026-12-24T17:23:12.478Z",
+      "lastSeenAt": "2026-12-24T17:23:12.478Z"
+    }
+  ]
+}
