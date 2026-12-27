@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T17:01:09.547Z",
+  "snapshots": [
+    "01:01"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-28-01",
+      "title": "铜异动：供需天平正在向哪边倾斜？",
+      "reason": "热度 60（热门）；14 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合全球受众；建议首发 微博快讯，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "全球",
+      "platforms": [
+        "微博快讯",
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 60,
+      "angle": "供需格局与价格弹性",
+      "keyword": "铜",
+      "newsTitle": "智利将重新审查英美资源集团与Codelco的铜矿合作协议",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1798390056000,
+      "firstSeenAt": "2026-12-27T17:01:09.547Z",
+      "lastSeenAt": "2026-12-27T17:01:09.547Z"
+    },
+    {
+      "id": "2026-12-28-02",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 40（温热）；2 小时内事件，仍在发酵窗口；6 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 40,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+      "newsUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798385400000,
+      "firstSeenAt": "2026-12-27T17:01:09.547Z",
+      "lastSeenAt": "2026-12-27T17:01:09.547Z"
+    },
+    {
+      "id": "2026-12-28-03",
+      "title": "gold之后，哪些资产会被重新定价？",
+      "reason": "热度 34（平静）；4 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 34,
+      "angle": "供需格局与价格弹性",
+      "keyword": "gold",
+      "newsTitle": "Don&#x2019;t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "newsUrl": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798377300000,
+      "firstSeenAt": "2026-12-27T17:01:09.547Z",
+      "lastSeenAt": "2026-12-27T17:01:09.547Z"
+    },
+    {
+      "id": "2026-12-28-04",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 37（平静）；2 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 37,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "以色列总理办公室：总理已决定任命预备役准将丹尼尔·哈加里为以色列国国家发言人兼公共外交机构负责人。",
+      "newsUrl": "",
+      "source": "金十数据",
+      "publishedAt": 1798390782000,
+      "firstSeenAt": "2026-12-27T17:01:09.547Z",
+      "lastSeenAt": "2026-12-27T17:01:09.547Z"
+    },
+    {
+      "id": "2026-12-28-05",
+      "title": "深聊丨财政之后，钱会往哪去？",
+      "reason": "热度 29（平静）；9 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 38,
+      "heat": 29,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "财政",
+      "newsTitle": "2027年全球市场最密集的考验，就在3月中旬至4月底",
+      "newsUrl": "https://wallstreetcn.com/articles/3788991",
+      "source": "华尔街见闻",
+      "publishedAt": 1798357503000,
+      "firstSeenAt": "2026-12-27T17:01:09.547Z",
+      "lastSeenAt": "2026-12-27T17:01:09.547Z"
+    },
+    {
+      "id": "2026-12-28-06",
+      "title": "从监管聊起：普通投资者能学到什么",
+      "reason": "热度 29（平静）；1 小时内事件，仍在发酵窗口；属「监管地缘」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 35,
+      "heat": 29,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "监管",
+      "newsTitle": "今冬中国北方首船智利进口车厘子抵达天津港",
+      "newsUrl": "https://www.cls.cn/detail/2573792",
+      "source": "财联社电报",
+      "publishedAt": 1798386292000,
+      "firstSeenAt": "2026-12-27T17:01:09.547Z",
+      "lastSeenAt": "2026-12-27T17:01:09.547Z"
+    }
+  ]
+}
