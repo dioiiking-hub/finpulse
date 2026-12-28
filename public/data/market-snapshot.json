@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-28T12:40:33+08:00",
+ "asOf": "2026-12-28T21:53:03+08:00",
  "sources": [
   "Yahoo Finance"
  ],
  "quotes": {
   "sh-comp": {
-   "price": 3554.363,
-   "changePct": -0.0948,
+   "price": 3553.6697,
+   "changePct": -0.1143,
    "spark": [
     3584.58,
     3587.83,
@@ -37,14 +37,14 @@
     3578.63,
     3583.72,
     3557.74,
-    3554.36
+    3553.67
    ],
    "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "sz-comp": {
-   "price": 10292.2451,
-   "changePct": -0.1727,
+   "price": 10274.8779,
+   "changePct": -0.3411,
    "spark": [
     10638.52,
     10659.41,
@@ -75,23 +75,23 @@
     10437.29,
     10478.06,
     10310.05,
-    10292.25
+    10274.88
    ],
    "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "chinext": {
-   "price": 2199.7773,
+   "price": 2194.4031,
    "changePct": 0.0,
    "spark": [
-    2199.78
+    2194.4
    ],
    "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "hsi": {
-   "price": 22462.3105,
-   "changePct": -1.0358,
+   "price": 22383.5508,
+   "changePct": -1.3828,
    "spark": [
     23753.84,
     23508.17,
@@ -122,14 +122,14 @@
     22230.68,
     22593.49,
     22697.41,
-    22462.31
+    22383.55
    ],
    "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "hstech": {
-   "price": 3.46,
-   "changePct": -2.4253,
+   "price": 3.424,
+   "changePct": -3.4405,
    "spark": [
     3.73,
     3.72,
@@ -160,7 +160,7 @@
     3.49,
     3.52,
     3.55,
-    3.46
+    3.42
    ],
    "asOf": "2026-12-28",
    "source": "Yahoo Finance",
@@ -281,10 +281,9 @@
    "source": "Yahoo Finance"
   },
   "vix": {
-   "price": 14.82,
-   "changePct": -5.4847,
+   "price": 17.01,
+   "changePct": 14.7773,
    "spark": [
-    19.3,
     22.91,
     25.46,
     24.56,
@@ -313,14 +312,15 @@
     17.0,
     17.35,
     15.68,
-    14.82
+    14.82,
+    17.01
    ],
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "gold": {
-   "price": 3608.3,
-   "changePct": -1.053,
+   "price": 3607.1001,
+   "changePct": -1.0859,
    "spark": [
     3886.3,
     3853.0,
@@ -351,14 +351,14 @@
     3607.3,
     3618.6,
     3646.7,
-    3608.3
+    3607.1
    ],
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "wti": {
-   "price": 80.99,
-   "changePct": 0.0741,
+   "price": 81.0,
+   "changePct": 0.0865,
    "spark": [
     88.56,
     85.72,
@@ -389,25 +389,24 @@
     84.34,
     81.29,
     80.93,
-    80.99
+    81.0
    ],
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "usdcnh": {
-   "price": 6.6814,
+   "price": 6.6826,
    "changePct": 0.0,
    "spark": [
     6.68
    ],
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   },
   "btc": {
-   "price": 48286.8594,
-   "changePct": -2.0504,
+   "price": 48623.5508,
+   "changePct": -1.2459,
    "spark": [
-    59321.42,
     59959.48,
     59535.66,
     59621.58,
@@ -436,13 +435,12 @@
     49187.5,
     49856.13,
     49297.64,
-    48286.86
+    49236.99,
+    48623.55
    ],
    "asOf": "2026-12-28",
    "source": "Yahoo Finance"
   }
  },
- "errors": {
-  "usdcnh": "fetch failed, kept previous"
- }
+ "errors": {}
 }
