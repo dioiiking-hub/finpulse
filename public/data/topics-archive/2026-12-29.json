@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T20:57:52.660Z",
+  "snapshots": [
+    "04:57"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-29-01",
+      "title": "深聊丨纳斯达克之后，钱会往哪去？",
+      "reason": "热度 64（热门）；19 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步微博快讯；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 66,
+      "heat": 64,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "纳斯达克",
+      "newsTitle": "美股费城半导体指数涨0.5%，刷新日高。存储芯片指数跌幅收窄至约0.2%，光通信指数跌幅再次收窄至0.6%。 标普500指数跌幅收窄至将近0.1%。 纳斯达克100指数跌幅收...",
+      "newsUrl": "https://wallstreetcn.com/livenews/3222034",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798490346000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-02",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 57（温热）；6 分钟内新鲜事件，时效性强；4 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 63,
+      "heat": 57,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准",
+      "newsUrl": "https://www.cls.cn/detail/2575008",
+      "source": "财联社电报",
+      "publishedAt": 1798491150000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-03",
+      "title": "深聊丨美元之后，钱会往哪去？",
+      "reason": "热度 48（温热）；30 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 55,
+      "heat": 48,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美元",
+      "newsTitle": "古巴钴储量全球第五 美国军事行动暂未引发价格波动",
+      "newsUrl": "https://flash.jin10.com/detail/20261229042758897800",
+      "source": "金十数据",
+      "publishedAt": 1798489678000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-04",
+      "title": "深聊丨通胀之后，钱会往哪去？",
+      "reason": "热度 54（温热）；35 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 53,
+      "heat": 54,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "通胀",
+      "newsTitle": "美债价格大致持稳",
+      "newsUrl": "https://wallstreetcn.com/livenews/3222028",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798489401000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-05",
+      "title": "s&p的另一面：那些被忽略的长期变量",
+      "reason": "热度 49（温热）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 52,
+      "heat": 49,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "s&p",
+      "newsTitle": "The &#x2018;Dogs of the Dow&#x2019; have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "newsUrl": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798486260000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-06",
+      "title": "一张图看懂oil这波行情的驱动因子",
+      "reason": "热度 45（温热）；45 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 45,
+      "angle": "供需格局与价格弹性",
+      "keyword": "oil",
+      "newsTitle": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+      "newsUrl": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "source": "CNBC",
+      "publishedAt": 1798488780000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-07",
+      "title": "原油之后，哪些资产会被重新定价？",
+      "reason": "热度 44（温热）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 49,
+      "heat": 44,
+      "angle": "供需格局与价格弹性",
+      "keyword": "原油",
+      "newsTitle": "财联社12月29日电，WTI原油期货结算价为每桶79.89美元，下跌1.04美元，跌幅1.29%。布伦特原油期货结算价为每桶90.15美元，下跌0.65美元，跌幅0.72%。",
+      "newsUrl": "https://www.cls.cn/detail/2575001",
+      "source": "财联社电报",
+      "publishedAt": 1798486519000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-08",
+      "title": "从英伟达聊起：普通投资者能学到什么",
+      "reason": "热度 43（温热）；4 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 48,
+      "heat": 43,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "英伟达",
+      "newsTitle": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+      "newsUrl": "https://wallstreetcn.com/articles/3789038",
+      "source": "华尔街见闻",
+      "publishedAt": 1798475479000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-09",
+      "title": "从dow聊起：普通投资者能学到什么",
+      "reason": "热度 41（温热）；2 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 47,
+      "heat": 41,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "newsUrl": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "source": "CNBC",
+      "publishedAt": 1798485237000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-10",
+      "title": "半导体的另一面：那些被忽略的长期变量",
+      "reason": "热度 40（温热）；13 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「科技AI」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 46,
+      "heat": 40,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "半导体",
+      "newsTitle": "财联社12月29日电，费城半导体指数攀升至盘中高点，上涨0.5%。",
+      "newsUrl": "https://www.cls.cn/detail/2575006",
+      "source": "财联社电报",
+      "publishedAt": 1798490705000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-11",
+      "title": "深聊丨欧盟之后，钱会往哪去？",
+      "reason": "热度 43（温热）；35 分钟内新鲜事件，时效性强；属「监管地缘」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 45,
+      "heat": 43,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "欧盟",
+      "newsTitle": "乌克兰总理：我们的目标只有一个，即乌克兰加入欧盟。",
+      "newsUrl": "https://flash.jin10.com/detail/20261229042250434800",
+      "source": "金十数据",
+      "publishedAt": 1798489370000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-12",
+      "title": "加密的另一面：那些被忽略的长期变量",
+      "reason": "热度 42（温热）；4 分钟内新鲜事件，时效性强；属「加密货币」主线，贴合国内盘受众；建议首发 播客；适合 40 分钟对谈展开，嘉宾可从机构化进程与链上数据切入。",
+      "category": "加密货币",
+      "region": "中国",
+      "platforms": [
+        "播客"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 42,
+      "angle": "机构化进程与链上数据",
+      "keyword": "加密",
+      "newsTitle": "Anthropic在Claude Desktop中隐藏了一个加密的系统扫描器。直到被发现后，他们才将其移除。",
+      "newsUrl": "https://wallstreetcn.com/livenews/3222036",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798491255000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-13",
+      "title": "一张图看懂天然气这波行情的驱动因子",
+      "reason": "热度 39（平静）；10 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 39,
+      "angle": "供需格局与价格弹性",
+      "keyword": "天然气",
+      "newsTitle": "暖冬预期主导市场，美国天然气期货创近一年来最大单日跌幅",
+      "newsUrl": "https://wallstreetcn.com/articles/3789066",
+      "source": "华尔街见闻新闻",
+      "publishedAt": 1798490920000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-14",
+      "title": "深聊丨fed之后，钱会往哪去？",
+      "reason": "热度 39（平静）；1 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 39,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "newsUrl": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "source": "CNBC",
+      "publishedAt": 1798487360000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    },
+    {
+      "id": "2026-12-29-15",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 37（平静）；5 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 41,
+      "heat": 37,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "据阿拉比亚电视台：埃及称将基于共同点加强与叙利亚的关系。",
+      "newsUrl": "https://flash.jin10.com/detail/20261229045313973800",
+      "source": "金十数据",
+      "publishedAt": 1798491193000,
+      "firstSeenAt": "2026-12-28T20:57:52.660Z",
+      "lastSeenAt": "2026-12-28T20:57:52.660Z"
+    }
+  ]
+}
