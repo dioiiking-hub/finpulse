@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T17:51:46.809Z",
+  "snapshots": [
+    "01:51"
+  ],
+  "topics": [
+    {
+      "id": "2026-12-31-01",
+      "title": "深聊丨央行之后，钱会往哪去？",
+      "reason": "热度 66（热门）；19 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 67,
+      "heat": 66,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "央行",
+      "newsTitle": "巴西央行：上周资金净流出21.79亿美元。",
+      "newsUrl": "https://flash.jin10.com/detail/20261231013318046800",
+      "source": "金十数据",
+      "publishedAt": 1798651998000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-02",
+      "title": "从ai聊起：普通投资者能学到什么",
+      "reason": "热度 59（温热）；37 分钟内新鲜事件，时效性强；5 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 64,
+      "heat": 59,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "AI数据中心开始“自带电力” NRG斥资32亿美元在得州建天然气电厂",
+      "newsUrl": "https://www.cls.cn/detail/2577781",
+      "source": "财联社电报",
+      "publishedAt": 1798650887000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-03",
+      "title": "深聊丨fed之后，钱会往哪去？",
+      "reason": "热度 60（热门）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度",
+        "微博快讯"
+      ],
+      "grade": "B",
+      "score": 60,
+      "heat": 60,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "fed",
+      "newsTitle": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote &#x2014; and the next one.",
+      "newsUrl": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798648860000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-04",
+      "title": "美股的另一面：那些被忽略的长期变量",
+      "reason": "热度 61（热门）；22 分钟内新鲜事件，时效性强；属「美股」主线，贴合全球受众；建议首发 播客，同步微博快讯；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "微博快讯",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 58,
+      "heat": 61,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "美股",
+      "newsTitle": "金十图示：2026年12月30日（周三）热门中概股行情一览（美股盘中）",
+      "newsUrl": "https://flash.jin10.com/detail/20261231013017871800",
+      "source": "金十数据",
+      "publishedAt": 1798651817000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-05",
+      "title": "从国债聊起：普通投资者能学到什么",
+      "reason": "热度 53（温热）；28 分钟内新鲜事件，时效性强；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 58,
+      "heat": 53,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "国债",
+      "newsTitle": "10年期德债收益率在四季度跌约30个基点",
+      "newsUrl": "https://wallstreetcn.com/livenews/3223725",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798651450000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-06",
+      "title": "利率的另一面：那些被忽略的长期变量",
+      "reason": "热度 51（温热）；1 小时内事件，仍在发酵窗口；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 57,
+      "heat": 51,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "利率",
+      "newsTitle": "财联社12月31日电，美国财政部拍卖四个月期国债，得标利率4.43%。",
+      "newsUrl": "https://www.cls.cn/detail/2577773",
+      "source": "财联社电报",
+      "publishedAt": 1798648379000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-07",
+      "title": "美联储的另一面：那些被忽略的长期变量",
+      "reason": "热度 59（温热）；39 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 56,
+      "heat": 59,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "鹰派美联储将为新年债券市场定下看跌基调",
+      "newsUrl": "https://wallstreetcn.com/livenews/3223723",
+      "source": "华尔街见闻快讯",
+      "publishedAt": 1798650780000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-08",
+      "title": "深聊丨财政之后，钱会往哪去？",
+      "reason": "热度 50（温热）；18 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 53,
+      "heat": 50,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "财政",
+      "newsTitle": "巴西财政部：11月联邦公共债务环比增长1.82%，总额达9.67万亿雷亚尔。",
+      "newsUrl": "https://flash.jin10.com/detail/20261231013329722800",
+      "source": "金十数据",
+      "publishedAt": 1798652009000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-09",
+      "title": "原油之后，哪些资产会被重新定价？",
+      "reason": "热度 53（温热）；40 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合全球受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "全球",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 52,
+      "heat": 53,
+      "angle": "供需格局与价格弹性",
+      "keyword": "原油",
+      "newsTitle": "胡塞武装再袭沙特能源设施，国际油价却双双下跌，分析师称基本面愈发利空原油",
+      "newsUrl": "https://flash.jin10.com/detail/20261231011137614800",
+      "source": "金十数据",
+      "publishedAt": 1798650697000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-10",
+      "title": "从dow聊起：普通投资者能学到什么",
+      "reason": "热度 51（温热）；1 小时内事件，仍在发酵窗口；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 51,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+      "newsUrl": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+      "source": "CNBC",
+      "publishedAt": 1798649030000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    },
+    {
+      "id": "2026-12-31-11",
+      "title": "特斯拉的另一面：那些被忽略的长期变量",
+      "reason": "热度 47（温热）；32 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「美股」主线，贴合全球受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 47,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "特斯拉",
+      "newsTitle": "马斯克：特斯拉(TSLA.O)对比其他汽车，就像智能手机对比翻盖手机。",
+      "newsUrl": "https://flash.jin10.com/detail/20261231011939270800",
+      "source": "金十数据",
+      "publishedAt": 1798651179000,
+      "firstSeenAt": "2026-12-30T17:51:46.809Z",
+      "lastSeenAt": "2026-12-30T17:51:46.809Z"
+    }
+  ]
+}
