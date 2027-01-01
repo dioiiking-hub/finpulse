@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T05:44:43+08:00",
+ "asOf": "2027-01-01T10:24:29+08:00",
  "sources": [
   "Yahoo Finance"
  ],
@@ -319,8 +319,8 @@
    "source": "Yahoo Finance"
   },
   "gold": {
-   "price": 3584.8,
-   "changePct": 1.4489,
+   "price": 3588.8999,
+   "changePct": 1.565,
    "spark": [
     3741.9,
     3685.5,
@@ -351,14 +351,14 @@
     3603.1,
     3564.2,
     3533.6,
-    3584.8
+    3588.9
    ],
    "asOf": "2026-12-31",
    "source": "Yahoo Finance"
   },
   "wti": {
-   "price": 80.63,
-   "changePct": 5.5919,
+   "price": 80.64,
+   "changePct": 5.605,
    "spark": [
     83.26,
     83.21,
@@ -389,13 +389,13 @@
     79.89,
     78.93,
     76.36,
-    80.63
+    80.64
    ],
    "asOf": "2026-12-31",
    "source": "Yahoo Finance"
   },
   "usdcnh": {
-   "price": 6.6691,
+   "price": 6.6668,
    "changePct": 0.0,
    "spark": [
     6.67
@@ -404,8 +404,8 @@
    "source": "Yahoo Finance"
   },
   "btc": {
-   "price": 49375.3711,
-   "changePct": -1.1271,
+   "price": 49226.8984,
+   "changePct": -1.4244,
    "spark": [
     58867.99,
     52760.89,
@@ -436,9 +436,9 @@
     48965.03,
     48033.08,
     49938.2,
-    49375.37
+    49226.9
    ],
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "source": "Yahoo Finance"
   }
  },
