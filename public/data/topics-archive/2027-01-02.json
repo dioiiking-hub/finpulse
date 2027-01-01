@@ -1,0 +1,185 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T18:22:16.951Z",
+  "snapshots": [
+    "02:22"
+  ],
+  "topics": [
+    {
+      "id": "2027-01-02-01",
+      "title": "深聊丨ai之后，钱会往哪去？",
+      "reason": "热度 56（温热）；1 小时内事件，仍在发酵窗口；4 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 62,
+      "heat": 56,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "newsUrl": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC",
+      "publishedAt": 1798824130000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-02",
+      "title": "深聊丨财政之后，钱会往哪去？",
+      "reason": "热度 46（温热）；31 分钟内新鲜事件，时效性强；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 46,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "财政",
+      "newsTitle": "法国大选或引爆欧元区危机，德国财政支持难以为继",
+      "newsUrl": "https://flash.jin10.com/detail/20270102015143920800",
+      "source": "金十数据",
+      "publishedAt": 1798825903000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-03",
+      "title": "深聊丨加息之后，钱会往哪去？",
+      "reason": "热度 41（温热）；11 小时内事件，仍在发酵窗口；3 家信源共振报道，确定性高；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 50,
+      "heat": 41,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "加息",
+      "newsTitle": "2026年，金银史诗级暴跌",
+      "newsUrl": "https://wallstreetcn.com/articles/3789370",
+      "source": "华尔街见闻",
+      "publishedAt": 1798788046000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-04",
+      "title": "从dow聊起：普通投资者能学到什么",
+      "reason": "热度 48（温热）；19 分钟内新鲜事件，时效性强；属「美股」主线，贴合美盘受众；建议首发 播客，同步短视频快评；适合 40 分钟对谈展开，嘉宾可从财报/估值与市场情绪切入。",
+      "category": "美股",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "短视频快评"
+      ],
+      "grade": "B",
+      "score": 49,
+      "heat": 48,
+      "angle": "财报/估值与市场情绪",
+      "keyword": "dow",
+      "newsTitle": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "newsUrl": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798826640000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-05",
+      "title": "深聊丨sec之后，钱会往哪去？",
+      "reason": "热度 37（平静）；1 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 44,
+      "heat": 37,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "sec",
+      "newsTitle": "The year&#x2019;s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "newsUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798822800000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-06",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 39（平静）；11 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 42,
+      "heat": 39,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
+      "newsUrl": "https://www.cls.cn/detail/2579290",
+      "source": "财联社电报",
+      "publishedAt": 1798827082000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-07",
+      "title": "从美联储聊起：普通投资者能学到什么",
+      "reason": "热度 35（平静）；13 小时内事件，仍在发酵窗口；属「宏观政策」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 35,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "美联储",
+      "newsTitle": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+      "newsUrl": "https://wallstreetcn.com/articles/3789365",
+      "source": "华尔街见闻",
+      "publishedAt": 1798781437000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    },
+    {
+      "id": "2027-01-02-08",
+      "title": "央行的另一面：那些被忽略的长期变量",
+      "reason": "热度 32（平静）；3 小时内事件，仍在发酵窗口；2 家信源共振报道，确定性高；属「宏观政策」主线，贴合国内盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "中国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 32,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "央行",
+      "newsTitle": "秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快",
+      "newsUrl": "https://www.cls.cn/detail/2579284",
+      "source": "财联社电报",
+      "publishedAt": 1798815399000,
+      "firstSeenAt": "2027-01-01T18:22:16.951Z",
+      "lastSeenAt": "2027-01-01T18:22:16.951Z"
+    }
+  ]
+}
