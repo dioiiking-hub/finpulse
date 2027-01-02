@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-03",
+  "generatedAt": "2027-01-02T16:58:56.526Z",
+  "snapshots": [
+    "00:58"
+  ],
+  "topics": [
+    {
+      "id": "2027-01-03-01",
+      "title": "深聊丨芯片之后，钱会往哪去？",
+      "reason": "热度 51（温热）；17 分钟内新鲜事件，时效性强；属「科技AI」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 51,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "芯片",
+      "newsTitle": "Anthropic CEO阿莫代伊：非常高兴看到《人工智能监督法案》、《芯片安全法案》和《匹配法案》现已成为法律。",
+      "newsUrl": "https://flash.jin10.com/detail/20270103004213598800",
+      "source": "金十数据",
+      "publishedAt": 1798908133000,
+      "firstSeenAt": "2027-01-02T16:58:56.526Z",
+      "lastSeenAt": "2027-01-02T16:58:56.526Z"
+    },
+    {
+      "id": "2027-01-03-02",
+      "title": "ai的另一面：那些被忽略的长期变量",
+      "reason": "热度 43（温热）；1 小时内事件，仍在发酵窗口；3 家信源共振报道，确定性高；属「科技AI」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从技术突破 → 产业链受益顺序切入。",
+      "category": "科技AI",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 51,
+      "heat": 43,
+      "angle": "技术突破 → 产业链受益顺序",
+      "keyword": "ai",
+      "newsTitle": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+      "newsUrl": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+      "source": "CNBC",
+      "publishedAt": 1798904317000,
+      "firstSeenAt": "2027-01-02T16:58:56.526Z",
+      "lastSeenAt": "2027-01-02T16:58:56.526Z"
+    },
+    {
+      "id": "2027-01-03-03",
+      "title": "一张图看懂oil这波行情的驱动因子",
+      "reason": "热度 47（温热）；21 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合美盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "美国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 48,
+      "heat": 47,
+      "angle": "供需格局与价格弹性",
+      "keyword": "oil",
+      "newsTitle": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+      "newsUrl": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798907880000,
+      "firstSeenAt": "2027-01-02T16:58:56.526Z",
+      "lastSeenAt": "2027-01-02T16:58:56.526Z"
+    },
+    {
+      "id": "2027-01-03-04",
+      "title": "宏观政策的另一面：那些被忽略的长期变量",
+      "reason": "热度 36（平静）；7 分钟内新鲜事件，时效性强；属「宏观政策」主线，贴合全球受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从宏观传导链条（政策 → 利率 → 资产价格）切入。",
+      "category": "宏观政策",
+      "region": "全球",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 40,
+      "heat": 36,
+      "angle": "宏观传导链条（政策 → 利率 → 资产价格）",
+      "keyword": "宏观政策",
+      "newsTitle": "以色列交通部长：以色列领空将逐步开放，客运航班将于周一白天恢复，每小时最多4班。",
+      "newsUrl": "https://flash.jin10.com/detail/20270103005147277800",
+      "source": "金十数据",
+      "publishedAt": 1798908707000,
+      "firstSeenAt": "2027-01-02T16:58:56.526Z",
+      "lastSeenAt": "2027-01-02T16:58:56.526Z"
+    },
+    {
+      "id": "2027-01-03-05",
+      "title": "天然气之后，哪些资产会被重新定价？",
+      "reason": "热度 34（平静）；39 分钟内新鲜事件，时效性强；属「大宗商品」主线，贴合国内盘受众；建议首发 短视频快评，同步播客；适合 40 分钟对谈展开，嘉宾可从供需格局与价格弹性切入。",
+      "category": "大宗商品",
+      "region": "中国",
+      "platforms": [
+        "短视频快评",
+        "播客"
+      ],
+      "grade": "B",
+      "score": 39,
+      "heat": 34,
+      "angle": "供需格局与价格弹性",
+      "keyword": "天然气",
+      "newsTitle": "伊方称船只在波斯湾和阿曼湾沿岸装载石油及天然气将被视为违规",
+      "newsUrl": "https://www.cls.cn/detail/2579608",
+      "source": "财联社电报",
+      "publishedAt": 1798906798000,
+      "firstSeenAt": "2027-01-02T16:58:56.526Z",
+      "lastSeenAt": "2027-01-02T16:58:56.526Z"
+    },
+    {
+      "id": "2027-01-03-06",
+      "title": "sec的另一面：那些被忽略的长期变量",
+      "reason": "热度 33（平静）；2 小时内事件，仍在发酵窗口；属「监管地缘」主线，贴合美盘受众；建议首发 播客，同步公众号深度；适合 40 分钟对谈展开，嘉宾可从政策博弈的影响矩阵切入。",
+      "category": "监管地缘",
+      "region": "美国",
+      "platforms": [
+        "播客",
+        "公众号深度"
+      ],
+      "grade": "B",
+      "score": 38,
+      "heat": 33,
+      "angle": "政策博弈的影响矩阵",
+      "keyword": "sec",
+      "newsTitle": "Internet access is an &#x2018;essential tool for life&#x2019; &#x2014; but the cost is keeping older people offline and putting them at risk",
+      "newsUrl": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": 1798902900000,
+      "firstSeenAt": "2027-01-02T16:58:56.526Z",
+      "lastSeenAt": "2027-01-02T16:58:56.526Z"
+    }
+  ]
+}
